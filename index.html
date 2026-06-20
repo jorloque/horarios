@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Reparto de horario · Informática</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Archivo:wght@400;500;600;700&family=Permanent+Marker&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<header>
+  <div class="pin"></div>
+  <h1>Sala de profesores</h1>
+  <p class="subtitulo">Arrastra cada asignatura desde el tablón hasta el casillero del profesor o profesora que la imparte. El total de horas semanales se actualiza solo.</p>
+</header>
+
+<main>
+
+  <section class="banco" id="banco">
+    <div class="banco-header">
+      <h2>Tablón · asignaturas sin asignar</h2>
+      <span class="conteo" id="conteo-banco">0 fichas</span>
+    </div>
+
+    <form class="form-nueva" id="form-nueva">
+      <input type="text" name="nombre" placeholder="Asignatura (ej. 1DAW)" required maxlength="24">
+      <input type="number" name="horas" placeholder="Horas" min="0" max="40" step="0.5" required>
+      <button type="submit" class="btn btn-anadir">+ Añadir ficha</button>
+      <button type="button" class="btn btn-reset" id="btn-reset">Vaciar todo</button>
+    </form>
+
+    <div class="bandeja" id="bandeja-banco" data-col="banco"></div>
+  </section>
+
+  <section class="casillero" id="casillero"></section>
+
+</main>
+
+<footer>Tus datos se guardan automáticamente en este navegador.</footer>
+
+<script src="app.js"></script>
+
+</body>
+</html>
